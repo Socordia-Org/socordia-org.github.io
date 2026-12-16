@@ -19,7 +19,7 @@ const GettingStarted: Component = () => {
             href="https://github.com/Backlang-Org/Backlang/releases"
             target="_blank"
           >
-            Backlang Compiler binary
+            Socordia Compiler binary
           </a>
         </li>
         <li>Start coding</li>

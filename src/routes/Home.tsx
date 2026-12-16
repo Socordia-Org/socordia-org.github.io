@@ -21,7 +21,7 @@ const Home: Component = () => {
     <main>
       <section class="flex flex-col mx-16 my-14">
         <SolidTyper
-          baseText="Backlang is "
+          baseText="Socordia is "
           texts={[
             "free",
             "open-source",
@@ -39,7 +39,7 @@ const Home: Component = () => {
         <div class="mt-5 flex gap-x-6 ">
           <div class="w-2/5">
             <p class="text-white font-inter text-lg pl-4 py-2 border-l-4 h-fit">
-              Backlang is an easy programming language with a{" "}
+              Socordia is an easy programming language with a{" "}
               <Link href="learn/macros">
                 <strong class="text-teal-300 underline">macro system</strong>
               </Link>{" "}
